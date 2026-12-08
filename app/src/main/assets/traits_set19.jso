@@ -1,0 +1,8 @@
+[
+  { "name_en": "Frontman", "name_vn": "Hát Chính", "breakpoints": [2, 4, 6], "champions": ["Elise", "Kobuko", "Sett", "Illaoi", "Renekton", "Galio", "Swain", "Shyvana", "Thresh", "Nunu"] },
+  { "name_en": "Swiftstriker", "name_vn": "Tốc Kích", "breakpoints": [2, 3, 4, 5], "champions": ["Yunara", "Ziggs", "Ashe", "Jax", "Bard", "Kayle", "Locke", "Zeri"] },
+  { "name_en": "Arcanist", "name_vn": "Pháp Sư", "breakpoints": [2, 4, 6], "champions": ["Ziggs", "Zoe", "Annie", "Karthus", "Swain", "Mel", "Vladimir"] },
+  { "name_en": "Bodyguard", "name_vn": "Vệ Sĩ", "breakpoints": [2, 4, 6], "champions": ["Kennen", "Lillia", "Jax", "Nasus", "K'Sante", "Tibbers", "Leona"] },
+  { "name_en": "Heartsteel", "name_vn": "Heartsteel", "breakpoints": [1, 3, 5, 7], "champions": ["Kayn", "Sett", "Ezreal", "K'Sante", "Alune", "Yone", "Aphelios"] },
+  { "name_en": "Beach Pop", "name_vn": "Beach Pop", "breakpoints": [3, 5, 7], "champions": ["Taric", "Zoe", "Ashe", "Renekton", "Syndra", "Graves", "Zac", "Taliyah"] }
+]

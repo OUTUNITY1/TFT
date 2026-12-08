@@ -1,0 +1,52 @@
+[
+  {
+    "name": "Ziggs",
+    "name_vn": "Ziggs",
+    "cost": 1,
+    "pool": 30,
+    "traits": ["Hyperpop", "Pháp Sư", "Tốc Kích"],
+    "role": "Xạ Thủ Phép",
+    "unlock": null,
+    "items": ["Ngọn Giáo Shojin", "Găng Bảo Thạch"]
+  },
+  {
+    "name": "Kobuko",
+    "name_vn": "Kobuko",
+    "cost": 1,
+    "pool": 30,
+    "traits": ["Hyperpop", "Hát Chính"],
+    "role": "Tanker Phép",
+    "unlock": "Ziggs 2 sao cầm 1 trang bị",
+    "items": ["Giáp Máu", "Vuốt Rồng"]
+  },
+  {
+    "name": "Ashe",
+    "name_vn": "Ashe",
+    "cost": 2,
+    "pool": 25,
+    "traits": ["Beach Pop", "Tốc Kích"],
+    "role": "Xạ Thủ",
+    "unlock": "1 tướng Beach Pop cầm 2 trang bị",
+    "items": ["Vô Cực Kiếm", "Cung Xanh", "Cuồng Đao"]
+  },
+  {
+    "name": "Jhin",
+    "name_vn": "Jhin",
+    "cost": 4,
+    "pool": 12,
+    "traits": ["Cổ Điển", "Xạ Thuật Sư"],
+    "role": "Carry Chính",
+    "unlock": null,
+    "items": ["Vô Cực Kiếm", "Cung Xanh", "Diệt Khổng Lồ"]
+  },
+  {
+    "name": "Baron Nashor",
+    "name_vn": "Baron",
+    "cost": 7,
+    "pool": 9,
+    "traits": ["Quái Vật Solo"],
+    "role": "Exodia",
+    "unlock": "Thu thập đủ 5 thành viên + Malzahar gây 60000 sát thương",
+    "items": ["Huyết Kiếm", "Quyền Năng"]
+  }
+]

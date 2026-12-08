@@ -1,0 +1,55 @@
+[
+  {
+    "name": "Cổ Điển Jhin",
+    "tier": "S",
+    "type": "Fast 8",
+    "final_board": ["Jhin", "Thresh", "Vladimir", "Smeech", "Lucian", "Nasus", "Galio", "K'Sante", "Mel"],
+    "carry": "Jhin",
+    "tank": "Thresh",
+    "early_keep": ["Katarina", "Renata", "Nasus"],
+    "roll_at": "Lên 8 ở 5-1 rồi roll",
+    "unlock_note": "Cần mở Thresh + Vladimir trước"
+  },
+  {
+    "name": "Beach Pop Ashe",
+    "tier": "S",
+    "type": "Slow Roll",
+    "final_board": ["Ashe", "Zoe", "Taric", "Renekton", "Syndra", "Graves", "Zac"],
+    "carry": "Ashe",
+    "tank": "Renekton",
+    "early_keep": ["Zoe", "Taric", "Ziggs"],
+    "roll_at": "Slow-roll ở 6-7 kiếm Ashe 3 sao",
+    "unlock_note": "Phải mở Ashe bằng tướng Beach Pop cầm 2 đồ"
+  },
+  {
+    "name": "Biên Đạo Ahri Fast 8",
+    "tier": "S",
+    "type": "Fast 8",
+    "final_board": ["Ahri", "Garen", "Alune", "Leona", "Malzahar", "Viego", "K'Sante", "Yone"],
+    "carry": "Ahri",
+    "tank": "Garen",
+    "early_keep": ["Lulu", "Renata", "Viego"],
+    "roll_at": "Lên 8 ở 5-1 rồi roll"
+  },
+  {
+    "name": "Heartsteel Yone",
+    "tier": "A",
+    "type": "Tiêu chuẩn",
+    "final_board": ["Yone", "Alune", "Kayn", "Sett", "Ezreal", "K'Sante", "Aphelios"],
+    "carry": "Yone",
+    "tank": "K'Sante",
+    "early_keep": ["Kayn", "Sett", "Ezreal"],
+    "roll_at": "Lên 8 rồi roll Yone + Alune 2 sao"
+  },
+  {
+    "name": "Hyperpop Kobuko Reroll",
+    "tier": "A",
+    "type": "Reroll",
+    "final_board": ["Kobuko", "Ziggs", "Lulu", "Tristana", "Teemo", "Sett"],
+    "carry": "Kobuko",
+    "tank": "Kobuko",
+    "early_keep": ["Ziggs", "Kobuko"],
+    "roll_at": "Slow-roll ở 6 kiếm Kobuko 3 sao",
+    "unlock_note": "Phải mở Kobuko -> Lulu -> Tristana theo chuỗi"
+  }
+]
