@@ -1,55 +1,27 @@
 name: Android Build - TFT Helper
-
 on:
   push:
     branches: [ "main", "master" ]
-  pull_request:
-    branches: [ "main", "master" ]
   workflow_dispatch:
-
 jobs:
   build:
     runs-on: ubuntu-latest
-
     steps:
-      - name: Checkout code
-        uses: actions/checkout@v4
-
-      - name: Debug - Xem repo đang có gì
-        run: |
-          echo "=== ROOT ==="
-          ls -la
-          echo "=== TÌM settings.gradle ==="
-          find . -name "settings.gradle*" -o -name "gradlew" | head -20
-          echo "=== CÂY THƯ MỤC ==="
-          find . -maxdepth 3 -type d | head -30
-
+      - uses: actions/checkout@v4
       - name: Set up JDK 17
         uses: actions/setup-java@v4
         with:
           java-version: '17'
           distribution: 'temurin'
           cache: gradle
-
-      - name: Build Debug APK - Tự tìm project
-        run: |
-          # Tìm folder chứa settings.gradle
-          PROJECT_DIR=$(find . -name "settings.gradle*" -exec dirname {} \; | head -1)
-          echo "Tìm thấy project ở: $PROJECT_DIR"
-          
-          if [ -z "$PROJECT_DIR" ]; then
-            echo "❌ KHÔNG TÌM THẤY PROJECT ANDROID - Bạn chưa push code lên!"
-            exit 1
-          fi
-          
-          cd "$PROJECT_DIR"
-          chmod +x gradlew || true
-          ./gradlew --no-daemon assembleDebug --stacktrace
-
+      - name: Setup Gradle 8.9
+        uses: gradle/actions/setup-gradle@v3
+        with:
+          gradle-version: '8.9'
+      - name: Build Debug APK
+        run: gradle --no-daemon assembleDebug --stacktrace
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
           name: TFT-Helper-Debug-APK
-          path: "**/app/build/outputs/apk/debug/app-debug.apk"
-          if-no-files-found: warn
-          retention-days: 7
+          path: app/build/outputs/apk/debug/app-debug.apk
